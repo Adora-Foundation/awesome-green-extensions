@@ -1,0 +1,962 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "slug": "beacon",
+      "name": "Beacon",
+      "category": "Website impact estimates",
+      "description": "Sends the current page URL to Digital Beacon for a report that estimates emissions from data transfer.",
+      "publisher": "Beacon",
+      "upstream": null,
+      "licence": null,
+      "privacy_policy": null,
+      "data_flows": "Digital Beacon receives the full address submitted for analysis. Avoid submitting private URLs.",
+      "independent_audit": null,
+      "evidence": [
+        "https://digitalbeacon.co/faqs",
+        "https://digitalbeacon.co/imprint"
+      ],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Firefox",
+          "store_id": "{dae0778f-2c21-4843-a4f8-c4cfd52064e4}",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/beacon/",
+          "publisher": "Beacon",
+          "version": "1",
+          "last_updated": "2021-10-07",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://addons.mozilla.org/api/v5/addons/addon/beacon/?lang=en-US",
+          "permission_source": "Store version permission declarations",
+          "notable_permissions": [
+            "activeTab"
+          ],
+          "licence": "All Rights Reserved"
+        }
+      ],
+      "access_summary": "Firefox grants access to the active tab."
+    },
+    {
+      "slug": "ecoindex-fr",
+      "name": "EcoIndex.fr",
+      "category": "Website impact estimates",
+      "description": "Looks up an existing EcoIndex score for the page and can request a new analysis. The score models environmental impact from page characteristics.",
+      "publisher": "Vincent Vatelot",
+      "upstream": "https://github.com/cnumr/EcoIndex_browser-plugin",
+      "licence": "CC BY-NC-ND 3.0 (source)",
+      "privacy_policy": "https://github.com/cnumr/EcoIndex_browser-plugin/blob/main/doc/PRIVACY-POLICY.md",
+      "data_flows": "The EcoIndex backend receives the full page URL and may log the requester’s IP address.",
+      "independent_audit": null,
+      "evidence": [
+        "https://github.com/cnumr/EcoIndex_browser-plugin/releases/tag/v2.12.3"
+      ],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "apeadjelacokohnkfclnhjlihklpclmp",
+          "url": "https://chromewebstore.google.com/detail/ecoindexfr/apeadjelacokohnkfclnhjlihklpclmp?hl=en",
+          "publisher": "Vincent Vatelot",
+          "version": "2.12.3",
+          "last_updated": "2026-11-06",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://chromewebstore.google.com/detail/ecoindexfr/apeadjelacokohnkfclnhjlihklpclmp?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "activeTab",
+            "storage",
+            "https://bff.ecoindex.fr/*"
+          ]
+        },
+        {
+          "browser": "Firefox",
+          "store_id": "{1d0f5905-390b-4b99-913d-5bf7be499a60}",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/ecoindex-fr/",
+          "publisher": "Vincent Vatelot",
+          "version": "2.12.3",
+          "last_updated": "2026-11-06",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://addons.mozilla.org/api/v5/addons/addon/ecoindex-fr/?lang=en-US",
+          "permission_source": "Store version permission declarations",
+          "notable_permissions": [
+            "activeTab",
+            "https://bff.ecoindex.fr/*",
+            "storage"
+          ],
+          "licence": "All Rights Reserved"
+        },
+        {
+          "browser": "Edge",
+          "store_id": "fioadgdggjngcpbeilfgacmddamnhnah",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/ecoindexfr/fioadgdggjngcpbeilfgacmddamnhnah",
+          "publisher": "Vincent Vatelot",
+          "version": "2.12.2",
+          "last_updated": "2026-08-18",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://microsoftedge.microsoft.com/addons/getproductdetailsbycrxid/fioadgdggjngcpbeilfgacmddamnhnah",
+          "permission_source": "Store product manifest",
+          "notable_permissions": [
+            "activeTab",
+            "storage",
+            "https://bff.ecoindex.fr/*"
+          ]
+        }
+      ],
+      "access_summary": "The listings declare access to the active tab, local storage and the EcoIndex service."
+    },
+    {
+      "slug": "ecolens",
+      "name": "EcoLens",
+      "category": "Website impact estimates",
+      "description": "Estimates page weight, energy use and emissions with CO2.js and checks the host against the Green Web Foundation registry.",
+      "publisher": "Varun Menon",
+      "upstream": null,
+      "licence": null,
+      "privacy_policy": "https://vanon.netlify.app/privacy/ecolens/",
+      "data_flows": "The publisher says scan history stays local and the domain goes to the Green Web Foundation for a hosting lookup.",
+      "independent_audit": null,
+      "evidence": [],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "ebibcmbmbcfcmafjjadeakilmhigpnfi",
+          "url": "https://chromewebstore.google.com/detail/ecolens-%E2%80%94-website-carbon/ebibcmbmbcfcmafjjadeakilmhigpnfi?hl=en",
+          "publisher": "Varun Menon",
+          "version": "0.1.0",
+          "last_updated": "2026-09-16",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://chromewebstore.google.com/detail/ecolens-%E2%80%94-website-carbon/ebibcmbmbcfcmafjjadeakilmhigpnfi?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "storage",
+            "activeTab",
+            "scripting",
+            "favicon",
+            "https://api.thegreenwebfoundation.org/*",
+            "optional webRequest",
+            "optional http://*/*",
+            "optional https://*/*"
+          ]
+        }
+      ],
+      "access_summary": "Accurate Mode can request permission to monitor requests across all HTTP and HTTPS sites."
+    },
+    {
+      "slug": "globemallow",
+      "name": "Globemallow",
+      "category": "Website impact estimates",
+      "description": "Grades a page and estimates the energy use and emissions associated with loading it.",
+      "publisher": "Palomino LLC / Globemallow.io",
+      "upstream": "https://github.com/con-schy1/Globemallow",
+      "licence": "Apache-2.0 (public source)",
+      "privacy_policy": "https://globemallow.io/#privacy",
+      "data_flows": "The publisher declares no data collection. Older public source sends the domain to Green Web Foundation. Its manifest predates the listed 1.0.0 builds, so current network behaviour is unverified.",
+      "independent_audit": null,
+      "evidence": [
+        "https://globemallow.io/",
+        "https://github.com/con-schy1/Globemallow/blob/0bb68d1/popup.js"
+      ],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "jibhiolaefbcfiahgolfpmngjefngdmd",
+          "url": "https://chromewebstore.google.com/detail/globemallow/jibhiolaefbcfiahgolfpmngjefngdmd?hl=en",
+          "publisher": "Palomino LLC",
+          "version": "1.0.0",
+          "last_updated": "2025-12-18",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured",
+            "Established Publisher"
+          ],
+          "evidence_url": "https://chromewebstore.google.com/detail/globemallow/jibhiolaefbcfiahgolfpmngjefngdmd?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "storage",
+            "activeTab",
+            "debugger"
+          ]
+        },
+        {
+          "browser": "Edge",
+          "store_id": "nbdlhghpkjhadffcigbopbbpdflcgnhc",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/globemallow/nbdlhghpkjhadffcigbopbbpdflcgnhc",
+          "publisher": "Globemallow.io",
+          "version": "1.0.0",
+          "last_updated": "2025-12-18",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://microsoftedge.microsoft.com/addons/getproductdetailsbycrxid/nbdlhghpkjhadffcigbopbbpdflcgnhc",
+          "permission_source": "Store product manifest",
+          "notable_permissions": [
+            "storage",
+            "activeTab",
+            "debugger"
+          ]
+        }
+      ],
+      "access_summary": "Both store manifests request debugger access, which can inspect the active page and its network traffic."
+    },
+    {
+      "slug": "greenit-analysis",
+      "name": "GreenIT-Analysis",
+      "category": "Website impact estimates",
+      "description": "Adds a DevTools panel that estimates a browsing journey’s EcoIndex and flags web eco-design practices for developers to investigate.",
+      "publisher": "Didierfred",
+      "upstream": "https://github.com/cnumr/GreenIT-Analysis",
+      "licence": "AGPL-3.0",
+      "privacy_policy": null,
+      "data_flows": "The Chrome publisher declares no data collection. The tool can clear the browser cache for an analysis.",
+      "independent_audit": null,
+      "evidence": [],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "mofbfhffeklkbebfclfaiifefjflcpad",
+          "url": "https://chromewebstore.google.com/detail/greenit-analysis/mofbfhffeklkbebfclfaiifefjflcpad?hl=en",
+          "publisher": "didierfred",
+          "version": "3.2.0",
+          "last_updated": "2025-12-31",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured"
+          ],
+          "evidence_url": "https://chromewebstore.google.com/detail/greenit-analysis/mofbfhffeklkbebfclfaiifefjflcpad?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "activeTab",
+            "tabs",
+            "browsingData",
+            "scripting",
+            "*://*/*"
+          ]
+        },
+        {
+          "browser": "Firefox",
+          "store_id": "{098defbc-7603-4de5-8a15-2b4c4cd7d4ac}",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/greenit-analysis/",
+          "publisher": "Didierfred",
+          "version": "3.2.0",
+          "last_updated": "2025-12-30",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://addons.mozilla.org/api/v5/addons/addon/greenit-analysis/?lang=en-US",
+          "permission_source": "Store version permission declarations",
+          "notable_permissions": [
+            "activeTab",
+            "tabs",
+            "<all_urls>",
+            "browsingData",
+            "devtools"
+          ],
+          "licence": "AGPLv3"
+        }
+      ],
+      "access_summary": "Can access all sites, inspect open tabs and clear browsing data."
+    },
+    {
+      "slug": "website-footprint",
+      "name": "Website Footprint",
+      "category": "Website impact estimates",
+      "description": "Displays a modelled carbon score per website and aggregates it across a browsing session.",
+      "publisher": "Advency",
+      "upstream": null,
+      "licence": null,
+      "privacy_policy": null,
+      "data_flows": "The store description says scoring uses no external server. The historical project website now leads to a landing page.",
+      "independent_audit": null,
+      "evidence": [],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "jlpnojjijmliogpegigbllcnpckflnik",
+          "url": "https://chromewebstore.google.com/detail/website-footprint/jlpnojjijmliogpegigbllcnpckflnik?hl=en",
+          "publisher": "Advency",
+          "version": "1.0.3",
+          "last_updated": "2022-04-15",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured"
+          ],
+          "evidence_url": "https://chromewebstore.google.com/detail/website-footprint/jlpnojjijmliogpegigbllcnpckflnik?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "storage",
+            "<all_urls>"
+          ]
+        }
+      ],
+      "access_summary": "Its Chrome manifest grants access to all sites."
+    },
+    {
+      "slug": "h264ify",
+      "name": "h264ify",
+      "category": "Browser resource use",
+      "description": "Requests H.264 video from YouTube. On devices with hardware H.264 decoding this can reduce CPU work. The codec choice limits available resolutions.",
+      "publisher": "erkserkserks",
+      "upstream": "https://github.com/erkserkserks/h264ify",
+      "licence": "MIT",
+      "privacy_policy": null,
+      "data_flows": "The Chrome publisher declares no data collection. Device and codec support determine the effect.",
+      "independent_audit": null,
+      "evidence": [
+        "https://github.com/erkserkserks/h264ify/issues/103"
+      ],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "aleakchihdccplidncghkekgioiakgal",
+          "url": "https://chromewebstore.google.com/detail/h264ify/aleakchihdccplidncghkekgioiakgal?hl=en",
+          "publisher": "erkserkserks",
+          "version": "2.0.1",
+          "last_updated": "2025-03-05",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured"
+          ],
+          "evidence_url": "https://chromewebstore.google.com/detail/h264ify/aleakchihdccplidncghkekgioiakgal?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "scripting",
+            "storage",
+            "*://*.youtube.com/*",
+            "*://*.youtube-nocookie.com/*",
+            "*://*.youtu.be/*"
+          ]
+        },
+        {
+          "browser": "Firefox",
+          "store_id": "jid1-TSgSxBhncsPBWQ@jetpack",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/h264ify/",
+          "publisher": "erkserkserks",
+          "version": "1.1.0",
+          "last_updated": "2019-09-09",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://addons.mozilla.org/api/v5/addons/addon/h264ify/?lang=en-US",
+          "permission_source": "Store version permission declarations",
+          "notable_permissions": [
+            "storage",
+            "*://*.youtube.com/*",
+            "*://*.youtube-nocookie.com/*",
+            "*://*.youtu.be/*"
+          ],
+          "licence": "MIT License"
+        },
+        {
+          "browser": "Edge",
+          "store_id": "ldjamdlpbjpcfagnckgipdjiamhdcnbd",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/h264ify/ldjamdlpbjpcfagnckgipdjiamhdcnbd",
+          "publisher": "erkserkserks",
+          "version": "2.0.1",
+          "last_updated": "2025-03-02",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured"
+          ],
+          "evidence_url": "https://microsoftedge.microsoft.com/addons/getproductdetailsbycrxid/ldjamdlpbjpcfagnckgipdjiamhdcnbd",
+          "permission_source": "Store product manifest",
+          "notable_permissions": [
+            "scripting",
+            "storage",
+            "*://*.youtube.com/*",
+            "*://*.youtube-nocookie.com/*",
+            "*://*.youtu.be/*"
+          ]
+        }
+      ],
+      "access_summary": "The listed permissions cover YouTube, youtube-nocookie.com and youtu.be."
+    },
+    {
+      "slug": "music-mode-for-youtube",
+      "name": "Music Mode for YouTube",
+      "category": "Browser resource use",
+      "description": "Blocks video on YouTube Music. On regular YouTube it hides video and can lower the stream quality. Transfer savings depend on the site and settings.",
+      "publisher": "Thunderarea",
+      "upstream": "https://github.com/Thunderarea/music-mode-for-youtube",
+      "licence": "All rights reserved",
+      "privacy_policy": "https://github.com/Thunderarea/music-mode-for-youtube#privacy-policy",
+      "data_flows": "The publisher says options stay in the browser and it collects no data.",
+      "independent_audit": null,
+      "evidence": [],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "abbpaepbpakcpipajigmlpnhlnbennna",
+          "url": "https://chromewebstore.google.com/detail/music-mode-for-youtube/abbpaepbpakcpipajigmlpnhlnbennna?hl=en",
+          "publisher": "Thunderarea",
+          "version": "6.5.23",
+          "last_updated": "2026-09-25",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured"
+          ],
+          "evidence_url": "https://chromewebstore.google.com/detail/music-mode-for-youtube/abbpaepbpakcpipajigmlpnhlnbennna?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "declarativeNetRequest",
+            "tabs",
+            "storage",
+            "unlimitedStorage"
+          ]
+        },
+        {
+          "browser": "Firefox",
+          "store_id": "{e960c19a-b3ce-477c-8a0d-d82959225dee}",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/music-mode-for-youtube/",
+          "publisher": "Thunderarea",
+          "version": "1.3.23",
+          "last_updated": "2026-09-25",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://addons.mozilla.org/api/v5/addons/addon/music-mode-for-youtube/?lang=en-US",
+          "permission_source": "Store version permission declarations",
+          "notable_permissions": [
+            "declarativeNetRequest",
+            "tabs",
+            "storage",
+            "unlimitedStorage",
+            "*://www.youtube.com/*",
+            "*://music.youtube.com/*",
+            "*://m.youtube.com/*",
+            "*://www.youtube-nocookie.com/*"
+          ],
+          "licence": "All Rights Reserved"
+        }
+      ],
+      "access_summary": "Can read tabs and change network requests on supported YouTube sites."
+    },
+    {
+      "slug": "onetab",
+      "name": "OneTab",
+      "category": "Browser resource use",
+      "description": "Closes selected tabs and saves their URLs in a list. Closing active pages can stop background CPU work and release memory until they are restored.",
+      "publisher": "OneTab Ltd",
+      "upstream": null,
+      "licence": null,
+      "privacy_policy": "https://www.one-tab.com/privacy",
+      "data_flows": "Optional “share as a web page” uploads the selected list. The Chrome description says Google generates site icons from tab domains. On Chrome, Edge and Firefox, optional Backup & Sync uploads encrypted tabs to OneTab’s servers.",
+      "independent_audit": null,
+      "evidence": [
+        "https://www.one-tab.com/",
+        "https://www.one-tab.com/troubleshooting"
+      ],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "chphlpgkkbolifaimnlloiipkdnihall",
+          "url": "https://chromewebstore.google.com/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall?hl=en",
+          "publisher": "OneTab Ltd",
+          "version": "2.24",
+          "last_updated": "2026-10-11",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured",
+            "Established Publisher"
+          ],
+          "evidence_url": "https://chromewebstore.google.com/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "favicon",
+            "unlimitedStorage",
+            "storage",
+            "tabs",
+            "activeTab",
+            "scripting",
+            "contextMenus",
+            "optional readingList",
+            "optional tabGroups",
+            "optional bookmarks",
+            "optional https://www.one-tab.com/*"
+          ]
+        },
+        {
+          "browser": "Safari",
+          "store_id": "id1540160809",
+          "url": "https://apps.apple.com/gb/app/onetab/id1540160809",
+          "publisher": "OneTab Ltd",
+          "version": "1.87",
+          "last_updated": "2024-11-14",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://apps.apple.com/gb/app/onetab/id1540160809",
+          "permission_source": null,
+          "notable_permissions": null,
+          "platform": "macOS"
+        },
+        {
+          "browser": "Firefox",
+          "store_id": "extension@one-tab.com",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/onetab/",
+          "publisher": "OneTab Team",
+          "version": "2.25",
+          "last_updated": "2026-10-21",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Recommended"
+          ],
+          "evidence_url": "https://addons.mozilla.org/api/v5/addons/addon/onetab/?lang=en-US",
+          "permission_source": "Store version permission declarations",
+          "notable_permissions": [
+            "unlimitedStorage",
+            "storage",
+            "tabs",
+            "scripting",
+            "contextMenus",
+            "optional tabGroups",
+            "optional bookmarks"
+          ],
+          "licence": "Custom License",
+          "privacy_policy": "https://addons.mozilla.org/en-US/firefox/addon/onetab/privacy/",
+          "licence_url": "https://addons.mozilla.org/en-US/firefox/addon/onetab/license/"
+        },
+        {
+          "browser": "Edge",
+          "store_id": "hoimpamkkoehapgenciaoajfkfkpgfop",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/onetab/hoimpamkkoehapgenciaoajfkfkpgfop",
+          "publisher": "OneTab Ltd",
+          "version": "2.24",
+          "last_updated": "2026-10-11",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured"
+          ],
+          "evidence_url": "https://microsoftedge.microsoft.com/addons/getproductdetailsbycrxid/hoimpamkkoehapgenciaoajfkfkpgfop",
+          "permission_source": "Store product manifest",
+          "notable_permissions": [
+            "favicon",
+            "unlimitedStorage",
+            "storage",
+            "tabs",
+            "activeTab",
+            "scripting",
+            "contextMenus",
+            "optional readingList",
+            "optional tabGroups",
+            "optional bookmarks",
+            "optional https://www.one-tab.com/*"
+          ]
+        }
+      ],
+      "access_summary": "The Chrome, Edge and Firefox listings include tab access, scripting and unlimited storage."
+    },
+    {
+      "slug": "tab-suspender",
+      "name": "Tab Suspender",
+      "category": "Browser resource use",
+      "description": "Suspends inactive tabs to reduce background processing and memory use. Battery impact depends on which pages were active.",
+      "publisher": "tab-suspender.com (ATCS)",
+      "upstream": "https://github.com/sergey-drpa/Tab-Suspender",
+      "licence": "GPL-3.0",
+      "privacy_policy": "https://tab-suspender.com/privacypolicy/",
+      "data_flows": "Its policy says tab URLs, titles and screenshots stay local. Settings can sync via Chrome and error reports go to Google Analytics.",
+      "independent_audit": null,
+      "evidence": [],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "fiabciakcmgepblmdkmemdbbkilneeeh",
+          "url": "https://chromewebstore.google.com/detail/tab-suspender/fiabciakcmgepblmdkmemdbbkilneeeh?hl=en",
+          "publisher": "tab-suspender.com",
+          "version": "2.0.14",
+          "last_updated": "2026-11-26",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured",
+            "Established Publisher"
+          ],
+          "evidence_url": "https://chromewebstore.google.com/detail/tab-suspender/fiabciakcmgepblmdkmemdbbkilneeeh?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "tabs",
+            "notifications",
+            "unlimitedStorage",
+            "contextMenus",
+            "storage",
+            "scripting",
+            "favicon",
+            "offscreen",
+            "*://*/*",
+            "<all_urls>"
+          ]
+        }
+      ],
+      "access_summary": "Its content script can run on all sites. It can inspect tabs and use unlimited storage."
+    },
+    {
+      "slug": "ublock-origin",
+      "name": "uBlock Origin",
+      "category": "Browser resource use",
+      "description": "Blocks matching network requests before content loads. This can avoid downloads and processing. The effect depends on the page and filter lists.",
+      "publisher": "Raymond Hill (gorhill)",
+      "upstream": "https://github.com/gorhill/uBlock",
+      "licence": "GPL-3.0-only",
+      "privacy_policy": "https://github.com/gorhill/uBlock/wiki/Privacy-policy",
+      "data_flows": "Filter lists are fetched from remote servers. Blocking operates on requests across sites.",
+      "independent_audit": null,
+      "evidence": [
+        "https://github.com/gorhill/uBlock/releases"
+      ],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Opera",
+          "store_id": "ublock",
+          "url": "https://addons.opera.com/en/extensions/details/ublock/",
+          "publisher": "gorhill",
+          "version": "1.76.6",
+          "last_updated": "2026-11-23",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://addons.opera.com/en/extensions/details/ublock/",
+          "permission_source": "Store permission summary",
+          "notable_permissions": [
+            "Access data on all websites",
+            "Privacy settings",
+            "Tabs and browsing activity",
+            "Unlimited storage"
+          ]
+        },
+        {
+          "browser": "Firefox",
+          "store_id": "uBlock0@raymondhill.net",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/",
+          "publisher": "Raymond Hill",
+          "version": "1.77.4",
+          "last_updated": "2026-11-27",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Recommended"
+          ],
+          "evidence_url": "https://addons.mozilla.org/api/v5/addons/addon/ublock-origin/?lang=en-US",
+          "permission_source": "Store version permission declarations",
+          "notable_permissions": [
+            "<all_urls>",
+            "tabs",
+            "privacy",
+            "dns",
+            "webRequestBlocking",
+            "unlimitedStorage"
+          ],
+          "licence": "GNU General Public License v3.0 only",
+          "privacy_policy": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/privacy/"
+        }
+      ],
+      "access_summary": "Both listings grant all-site access and access to browser privacy settings."
+    },
+    {
+      "slug": "ublock-origin-lite",
+      "name": "uBlock Origin Lite",
+      "category": "Browser resource use",
+      "description": "Uses browser rules to block matching requests. This can reduce traffic and processing without keeping a filtering process running continuously.",
+      "publisher": "Raymond Hill",
+      "upstream": "https://github.com/gorhill/uBlock/tree/master/platform/mv3",
+      "licence": "GPL-3.0-only",
+      "privacy_policy": "https://github.com/uBlockOrigin/uBOL-home/wiki/Privacy-policy",
+      "data_flows": "The publisher says it collects no browsing data. If you subscribe to a remote filter list, the extension fetches it from its host.",
+      "independent_audit": null,
+      "evidence": [
+        "https://github.com/uBlockOrigin/uBOL-home",
+        "https://github.com/uBlockOrigin/uBOL-home/releases"
+      ],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "ddkjiahejlhfcafbddmgiahcphecmpfh",
+          "url": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh?hl=en",
+          "publisher": "Raymond Hill (gorhill)",
+          "version": "2026.1124.1811",
+          "last_updated": "2026-11-25",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured"
+          ],
+          "evidence_url": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "activeTab",
+            "alarms",
+            "declarativeNetRequest",
+            "offscreen",
+            "scripting",
+            "storage",
+            "unlimitedStorage",
+            "userScripts",
+            "<all_urls>"
+          ]
+        },
+        {
+          "browser": "Edge",
+          "store_id": "cimighlppcgcoapaliogpjjdehbnofhn",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/ublock-origin-lite/cimighlppcgcoapaliogpjjdehbnofhn",
+          "publisher": "Raymond Hill (gorhill)",
+          "version": "2026.1127.1828",
+          "last_updated": "2026-11-27",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured"
+          ],
+          "evidence_url": "https://microsoftedge.microsoft.com/addons/getproductdetailsbycrxid/cimighlppcgcoapaliogpjjdehbnofhn",
+          "permission_source": "Store product manifest",
+          "notable_permissions": [
+            "activeTab",
+            "alarms",
+            "declarativeNetRequest",
+            "offscreen",
+            "scripting",
+            "storage",
+            "unlimitedStorage",
+            "userScripts",
+            "<all_urls>"
+          ]
+        },
+        {
+          "browser": "Firefox",
+          "store_id": "uBOLiteRedux@raymondhill.net",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin-lite/",
+          "publisher": "Raymond Hill",
+          "version": "2026.1127.1828",
+          "last_updated": "2026-11-27",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Recommended"
+          ],
+          "evidence_url": "https://addons.mozilla.org/api/v5/addons/addon/ublock-origin-lite/?lang=en-US",
+          "permission_source": "Store version permission declarations",
+          "notable_permissions": [
+            "activeTab",
+            "alarms",
+            "declarativeNetRequest",
+            "scripting",
+            "storage",
+            "unlimitedStorage",
+            "<all_urls>",
+            "optional userScripts"
+          ],
+          "licence": "GNU General Public License v3.0 only",
+          "privacy_policy": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin-lite/privacy/"
+        },
+        {
+          "browser": "Safari",
+          "store_id": "id6745342698",
+          "url": "https://apps.apple.com/us/app/ublock-origin-lite/id6745342698",
+          "publisher": "Raymond Hill",
+          "version": "2026.1127.1828",
+          "last_updated": "2026-11-28",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://apps.apple.com/us/app/ublock-origin-lite/id6745342698",
+          "permission_source": null,
+          "notable_permissions": null,
+          "platform": "iOS, iPadOS, macOS"
+        }
+      ],
+      "access_summary": "The Chrome and Edge manifests declare all-site access. Check the filtering mode and site permissions in your browser."
+    },
+    {
+      "slug": "ecosia",
+      "name": "Ecosia",
+      "category": "Funding climate projects",
+      "description": "Directs searches to Ecosia. The publisher reports using search profits for climate projects including reforestation. Funding depends on revenue.",
+      "publisher": "Ecosia GmbH",
+      "upstream": null,
+      "licence": null,
+      "privacy_policy": "https://info.ecosia.org/privacy",
+      "data_flows": "Search terms go to the search provider. Chrome also defines a remote suggestion service.",
+      "independent_audit": null,
+      "evidence": [
+        "https://support.ecosia.org/article/657-installing-ecosia-on-your-desktop-device",
+        "https://blog.ecosia.org/goodbye-freetree/"
+      ],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "eedlgdlajadkbbjoobobefphmfkcchfk",
+          "url": "https://chromewebstore.google.com/detail/ecosia-the-search-engine/eedlgdlajadkbbjoobobefphmfkcchfk?hl=en",
+          "publisher": "ecosia.org (developer contact Christian Kroll)",
+          "version": "7.8.0",
+          "last_updated": "2026-10-08",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured",
+            "Established Publisher"
+          ],
+          "evidence_url": "https://chromewebstore.google.com/detail/ecosia-the-search-engine/eedlgdlajadkbbjoobobefphmfkcchfk?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "cookies",
+            "*://*.ecosia.org/*"
+          ]
+        },
+        {
+          "browser": "Edge",
+          "store_id": "fhfidmlnclkepgapcephbaciajegheco",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/ecosia-the-search-engin/fhfidmlnclkepgapcephbaciajegheco",
+          "publisher": "Ecosia GmbH",
+          "version": "12.12.3",
+          "last_updated": "2026-11-09",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://microsoftedge.microsoft.com/addons/getproductdetailsbycrxid/fhfidmlnclkepgapcephbaciajegheco",
+          "permission_source": "Store product manifest",
+          "notable_permissions": [
+            "cookies",
+            "storage",
+            "topSites",
+            "*://*.ecosia.org/*"
+          ]
+        },
+        {
+          "browser": "Firefox",
+          "store_id": "{d04b0b40-3dab-4f0b-97a6-04ec3eddbfb0}",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/ecosia-the-green-search/",
+          "publisher": "Ecosia Dev Team",
+          "version": "6.5.2",
+          "last_updated": "2026-06-17",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://addons.mozilla.org/api/v5/addons/addon/ecosia-the-green-search/?lang=en-US",
+          "permission_source": "Store version permission declarations",
+          "notable_permissions": [
+            "storage",
+            "contextMenus",
+            "*://*.ecosia.org/*"
+          ],
+          "licence": "Mozilla Public License 2.0",
+          "privacy_policy": "https://addons.mozilla.org/en-US/firefox/addon/ecosia-the-green-search/privacy/"
+        }
+      ],
+      "access_summary": "The Edge manifest requests access to cookies and frequently visited sites."
+    },
+    {
+      "slug": "treeclicks",
+      "name": "TreeClicks",
+      "category": "Funding climate projects",
+      "description": "Attributes eligible shopping referrals to TreeClicks. The publisher says it allocates part of the commission to tree planting. A purchase has no verified per-order carbon offset.",
+      "publisher": "Jebede / TreeClicks",
+      "upstream": null,
+      "licence": null,
+      "privacy_policy": "https://www.treeclicks.com/privacy-policy",
+      "data_flows": "Affiliate networks can receive referral and transaction data. The Safari developer disclosure includes purchases, contact information, browsing history, identifiers, usage and diagnostics.",
+      "independent_audit": null,
+      "evidence": [
+        "https://www.treeclicks.com/tree-planting-browser"
+      ],
+      "last_checked": "2026-11-29",
+      "listings": [
+        {
+          "browser": "Chrome",
+          "store_id": "obcaknmopenojgcmacjbkpdjainhaebn",
+          "url": "https://chromewebstore.google.com/detail/treeclicks-plant-trees-wh/obcaknmopenojgcmacjbkpdjainhaebn?hl=en",
+          "publisher": "Jebede",
+          "version": "0.0.8.9",
+          "last_updated": "2024-03-23",
+          "last_checked": "2026-11-29",
+          "store_signals": [
+            "Featured",
+            "Established Publisher"
+          ],
+          "evidence_url": "https://chromewebstore.google.com/detail/treeclicks/obcaknmopenojgcmacjbkpdjainhaebn?hl=en",
+          "permission_source": "Store-embedded manifest",
+          "notable_permissions": [
+            "notifications",
+            "storage",
+            "alarms",
+            "https://*/*",
+            "http://*/*"
+          ]
+        },
+        {
+          "browser": "Edge",
+          "store_id": "fjjkhcmgengjmfbnbljfhjhmknmhnbgp",
+          "url": "https://microsoftedge.microsoft.com/addons/detail/treeclicks-plant-trees-/fjjkhcmgengjmfbnbljfhjhmknmhnbgp",
+          "publisher": "Jebede",
+          "version": "0.0.8.9",
+          "last_updated": "2024-03-22",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://microsoftedge.microsoft.com/addons/getproductdetailsbycrxid/fjjkhcmgengjmfbnbljfhjhmknmhnbgp",
+          "permission_source": "Store product manifest",
+          "notable_permissions": [
+            "notifications",
+            "storage",
+            "alarms",
+            "https://*/*",
+            "http://*/*"
+          ]
+        },
+        {
+          "browser": "Firefox",
+          "store_id": "{f9d02b96-eabb-4479-ba75-6330aeb7a467}",
+          "url": "https://addons.mozilla.org/en-US/firefox/addon/treeclicks/",
+          "publisher": "treeclicks",
+          "version": "0.0.8.5",
+          "last_updated": "2022-03-07",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://addons.mozilla.org/api/v5/addons/addon/treeclicks/?lang=en-US",
+          "permission_source": "Store version permission declarations",
+          "notable_permissions": [
+            "notifications",
+            "https://*/*",
+            "http://*/*",
+            "tabs",
+            "storage",
+            "alarms",
+            "*://*/*"
+          ],
+          "licence": "All Rights Reserved",
+          "privacy_policy": "https://addons.mozilla.org/en-US/firefox/addon/treeclicks/privacy/"
+        },
+        {
+          "browser": "Opera",
+          "store_id": "treeclicks-plant-trees-while-shopping",
+          "url": "https://addons.opera.com/en-gb/extensions/details/treeclicks-plant-trees-while-shopping/",
+          "publisher": "treeclicks",
+          "version": "0.0.9.0",
+          "last_updated": "2024-04-10",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://addons.opera.com/en-gb/extensions/details/treeclicks-plant-trees-while-shopping/",
+          "permission_source": "Store permission summary",
+          "notable_permissions": [
+            "Access data on all websites",
+            "Notifications"
+          ],
+          "licence": "Copyright TreeClicks",
+          "licence_url": "https://addons.opera.com/en-gb/extensions/license/treeclicks-plant-trees-while-shopping/"
+        },
+        {
+          "browser": "Safari",
+          "store_id": "id1486615831",
+          "url": "https://apps.apple.com/us/app/treeclicks-for-safari/id1486615831",
+          "publisher": "Jebede",
+          "version": "1.7.1",
+          "last_updated": "2022-03-31",
+          "last_checked": "2026-11-29",
+          "store_signals": [],
+          "evidence_url": "https://apps.apple.com/us/app/treeclicks-for-safari/id1486615831",
+          "permission_source": null,
+          "notable_permissions": null,
+          "platform": "macOS"
+        }
+      ],
+      "access_summary": "The Chrome, Edge, Opera and Firefox listings grant access to all websites."
+    }
+  ]
+}
